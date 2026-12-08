@@ -1,0 +1,330 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8e9e8">
+
+  <title>A Little Date? ♡</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Poppins:wght@400;500;600;700&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <link rel="preload" as="image" href="gif/dudu-flow-kiss-cute-dudu.gif">
+  <link rel="preload" as="image" href="gif/cuddle-cute.gif">
+  <link rel="preload" as="image" href="gif/sad-cry.gif">
+  <link rel="preload" as="image" href="gif/bubu-dudu.gif">
+</head>
+
+<body><!-- ENVELOPE INTRO -->
+<div id="letter-intro" class="letter-intro">
+
+  <div class="letter-content">
+
+    <p class="letter-small">A LITTLE SOMETHING FOR YOU</p>
+
+    <h1 class="letter-heading">Hey, you! ♡</h1>
+
+    <p class="letter-subtitle">
+      I have something I'd like to ask you...
+    </p>
+
+    <div class="envelope-wrapper" id="envelope-wrapper">
+
+      <div class="envelope">
+        <div class="envelope-back"></div>
+
+        <div class="letter-paper">
+          <span class="letter-heart">♡</span>
+          <p>Someone has a little question for you...</p>
+        </div>
+
+        <div class="envelope-front"></div>
+        <div class="envelope-flap"></div>
+      </div>
+
+    </div>
+
+    <button id="open-letter" class="btn btn-primary">
+      Open my little note ♡
+    </button>
+
+    <button id="continue-letter" class="btn btn-primary" hidden>
+      Continue ♡
+    </button>
+
+    <p class="letter-footer">made with a little courage and care</p>
+
+  </div>
+
+</div>
+<!-- END ENVELOPE INTRO -->
+  <!-- BACKGROUND DECORATIONS -->
+  <div id="hearts" aria-hidden="true">
+    <div class="bg-orb orb-a"></div>
+    <div class="bg-orb orb-b"></div>
+    <div class="bg-orb orb-c"></div>
+
+    <!-- FLOATING HEARTS -->
+    <span class="floating-item heart">♡</span>
+    <span class="floating-item heart">♥</span>
+    <span class="floating-item heart">♡</span>
+    <span class="floating-item heart">♥</span>
+    <span class="floating-item heart">♡</span>
+    <span class="floating-item heart">♥</span>
+    <span class="floating-item heart">♡</span>
+    <span class="floating-item heart">♥</span>
+    <span class="floating-item heart">♡</span>
+    <span class="floating-item heart">♥</span>
+    <span class="floating-item heart">♡</span>
+    <span class="floating-item heart">♥</span>
+    <span class="floating-item heart">♡</span>
+    <span class="floating-item heart">♥</span>
+    <span class="floating-item heart">♡</span>
+    <span class="floating-item heart">♥</span>
+    <span class="floating-item heart">♡</span>
+    <span class="floating-item heart">♥</span>
+    <span class="floating-item heart">♡</span>
+    <span class="floating-item heart">♥</span>
+
+    <!-- FLOATING ROSES -->
+    <span class="floating-item rose">🌹</span>
+    <span class="floating-item rose">🌹</span>
+    <span class="floating-item rose">🌹</span>
+    <span class="floating-item rose">🌹</span>
+    <span class="floating-item rose">🌹</span>
+    <span class="floating-item rose">🌹</span>
+    <span class="floating-item rose">🌹</span>
+    <span class="floating-item rose">🌹</span>
+    <span class="floating-item rose">🌹</span>
+    <span class="floating-item rose">🌹</span>
+    <span class="floating-item rose">🌹</span>
+    <span class="floating-item rose">🌹</span>
+    <span class="floating-item rose">🌹</span>
+    <span class="floating-item rose">🌹</span>
+    <span class="floating-item rose">🌹</span>
+    <span class="floating-item rose">🌹</span>
+  </div>
+
+  <main class="app">
+
+    <!-- LANDING PAGE -->
+    <section id="step-landing" class="step active">
+      <div class="card">
+        <div class="card-inner">
+
+          <p id="no-message" class="no-message" aria-live="polite"></p>
+
+          <div class="emoji-pop" aria-hidden="true">💌</div>
+
+          <p class="eyebrow">A LITTLE SOMETHING FOR YOU</p>
+
+          <h1 class="script-title">Will you be my date?</h1>
+
+          <p class="subtitle">
+            I've been wanting to ask you something...
+            so I made this little page just for you.
+          </p>
+
+          <div class="btn-row">
+            <button id="btn-yes" class="btn btn-yes" type="button">
+              Yes, that sounds lovely! ♡
+            </button>
+
+            <button id="btn-no" class="btn btn-no" type="button">
+              Maybe another time
+            </button>
+          </div>
+
+          <p class="hint">
+            No pressure, okay? I just thought I'd ask. :)
+          </p>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CHOOSE DATE ACTIVITY -->
+    <section id="step-date" class="step">
+      <div class="card">
+        <div class="card-inner">
+
+          <div class="step-tag">A LITTLE PLAN · 01</div>
+
+          <h2 class="title">What would you like to do?</h2>
+
+          <p class="subtitle">
+            Pick something that sounds fun to you.
+          </p>
+
+          <div class="options" id="date-options"></div>
+
+          <button class="btn btn-primary" id="date-next" type="button" disabled>
+            Sounds good →
+          </button>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CHOOSE DATE -->
+    <section id="step-calendar" class="step">
+      <div class="card">
+        <div class="card-inner">
+
+          <div class="step-tag">A LITTLE PLAN · 02</div>
+
+          <h2 class="title">When are you free?</h2>
+
+          <p class="subtitle">
+            Let's find a day that works for both of us.
+          </p>
+
+          <div class="gif-show kiss-gif">
+            <img src="gif/dudu-flow-kiss-cute-dudu.gif" alt="Cute animated characters">
+          </div>
+
+          <input type="date" id="date-picker" class="date-input">
+
+          <button class="btn btn-primary" id="cal-next" type="button" disabled>
+            Next →
+          </button>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CHOOSE TIME -->
+    <section id="step-time" class="step">
+      <div class="card">
+        <div class="card-inner">
+
+          <div class="step-tag">A LITTLE PLAN · 03</div>
+
+          <h2 class="title">What time works for you?</h2>
+
+          <p class="subtitle">
+            I'm pretty flexible, so you can pick.
+          </p>
+
+          <div class="gif-show kiss-gif">
+            <img src="gif/dudu-flow-kiss-cute-dudu.gif" alt="Cute animated characters">
+          </div>
+
+          <input type="time" id="time-picker" class="time-input">
+
+          <div class="btn-row">
+            <button class="btn btn-ghost" id="time-back" type="button">
+              ← Back
+            </button>
+
+            <button class="btn btn-primary" id="time-next" type="button" disabled>
+              Next →
+            </button>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CHOOSE FOOD -->
+    <section id="step-food" class="step">
+      <div class="card">
+        <div class="card-inner">
+
+          <div class="step-tag">A LITTLE PLAN · 04</div>
+
+          <h2 class="title">And what should we eat?</h2>
+
+          <p class="subtitle">
+            Because good food makes everything better.
+          </p>
+
+          <div class="options" id="food-options"></div>
+
+          <div class="btn-row">
+            <button class="btn btn-ghost" id="food-back" type="button">
+              ← Back
+            </button>
+
+            <button class="btn btn-primary" id="food-next" type="button" disabled>
+              Finish our plan ♡
+            </button>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL SUMMARY -->
+    <section id="step-result" class="step">
+      <div class="card">
+        <div class="card-inner">
+
+          <div class="emoji-pop" aria-hidden="true">🥰</div>
+
+          <p class="eyebrow">IT'S A PLAN!</p>
+
+          <h1 class="script-title">That sounds lovely!</h1>
+
+          <p class="subtitle">
+            Here's what our little date could look like.
+          </p>
+
+          <div class="summary">
+
+            <div class="summary-item">
+              <span class="summary-label">The plan</span>
+              <span class="summary-value" id="result-date">—</span>
+            </div>
+
+            <div class="summary-item">
+              <span class="summary-label">The day</span>
+              <span class="summary-value" id="result-day">—</span>
+            </div>
+
+            <div class="summary-item">
+              <span class="summary-label">The time</span>
+              <span class="summary-value" id="result-time">—</span>
+            </div>
+
+            <div class="summary-item">
+              <span class="summary-label">The food</span>
+              <span class="summary-value" id="result-food">—</span>
+            </div>
+
+          </div>
+
+          <div class="gif-show hug-gif">
+            <img src="gif/cuddle-cute.gif" alt="Cute animated characters hugging">
+          </div>
+
+          <div class="thank-you">
+            <p>Thanks for considering a little date with me.</p>
+            <p class="big-love">Looking forward to it! ♡</p>
+          </div>
+
+          <div class="btn-row">
+            <button class="btn btn-primary" id="save-plan" type="button">
+              Save our plan
+            </button>
+
+            <button class="btn btn-ghost" id="restart" type="button">
+              Start over
+            </button>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
